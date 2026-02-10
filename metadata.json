@@ -1,0 +1,5 @@
+{
+  "name": "RetroOS",
+  "description": "A high-performance web-based SNES emulator with modern UI.",
+  "requestFramePermissions": []
+}
